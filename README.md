@@ -1,22 +1,15 @@
-# webslinger.pet 🕸️
+# web-slinger-pet
 
-A pixel Spider-Man who lives **on** your page — not over it. He patrols your
-nav, hops button to button, web-swings to a distant card, perches on a heading
-to stretch, and turns to face you to say something unkind about your copy. If
-there's nothing beneath him… he falls. Every ground contact is a real DOM
-element. That's the golden rule.
+A pixel-art pet that swings from the buttons, headings, and cards on a real webpage. Built with TypeScript and Canvas 2D with zero runtime dependencies.
 
-He runs himself. Keyboard control is still there and takes over the instant you
-touch it, but left alone he has his own reasons for what he does.
+**[Play the live demo](https://malaybhai11.github.io/web-slinger-pet/)** · [Browse the sprite sheet](https://malaybhai11.github.io/web-slinger-pet/sprites.html)
 
-Zero runtime dependencies. Pure TypeScript + Canvas 2D — **no WebGL, no
-WebGPU** — at a locked 60fps.
+[![The pet jumps, attaches a web to the navigation, and swings across the page](docs/playground.gif)](https://malaybhai11.github.io/web-slinger-pet/)
 
 ## run it
 
 ```bash
-npm install
-npm run dev      # builds the atlas, compiles src/ -> public/js/, serves :3000
+npm ci && npm run dev      # builds the atlas, compiles src/ -> public/js/, serves :3000
 ```
 
 Open http://localhost:3000. He spawns standing on the big title.
@@ -180,9 +173,11 @@ and `__hero.testCast(x, y)` to dry-run a web shot.
 Serve `public/assets/hero-atlas.png` alongside it. No attributes, no config —
 every visible element is already his playground.
 
+## License
+
+The engine, demo source, and build tools are available under the [MIT License](LICENSE). The Spider-Man character, branding, and sprite artwork (including the generated atlas and demo capture) are excluded from that grant. Use artwork you have permission to distribute when reusing the engine.
+
 ## notes
 
 - Audio is synthesized with Web Audio oscillators and noise; there are no audio
   assets.
-- Spider-Man is Marvel/Disney IP. Fine for a personal project; worth knowing
-  before publishing anything under that name.

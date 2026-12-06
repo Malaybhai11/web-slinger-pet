@@ -6,7 +6,7 @@
  * offsets. Run `npm run sprites` to rebuild.
  */
 
-export const ATLAS_URL = '/assets/hero-atlas.png';
+export const ATLAS_URL = new URL('../../../assets/hero-atlas.png', import.meta.url).href;
 export const CELL = 96;
 export const ANCHOR_X = 48;
 export const ANCHOR_Y = 88;
