@@ -213,7 +213,7 @@ const ts = `/**
  * offsets. Run \`npm run sprites\` to rebuild.
  */
 
-export const ATLAS_URL = '/assets/hero-atlas.png';
+export const ATLAS_URL = new URL('../../../assets/hero-atlas.png', import.meta.url).href;
 export const CELL = ${CELL};
 export const ANCHOR_X = ${ANCHOR_X};
 export const ANCHOR_Y = ${ANCHOR_Y};
@@ -265,7 +265,7 @@ const html = `<!doctype html>
   .lbl { width:150px; color:#b9b9c8 } .lbl em { color:#6f6f80; font-style:normal; display:block; font-size:11px }
   .play, .strip i {
     width:var(--cell); height:var(--cell);
-    background-image:url('/assets/hero-atlas.png');
+    background-image:url('./assets/hero-atlas.png');
     image-rendering:pixelated; transform:scale(2); transform-origin:top left;
   }
   .play { outline:1px solid #2f2f3c }
